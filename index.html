@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8fa">
+  <meta name="description" content="Descubre la moda infantil de Maciel Llantoy Kids. Polos, conjuntos, faldas short y más. Compra por unidad o consulta precios mayoristas.">
+  <title>Maciel Llantoy Kids | Moda infantil</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-overrides.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <div class="announcement">
+    <div class="announcement-inner">
+      <span>Moda infantil con mucho amor</span>
+      <span class="announcement-divider" aria-hidden="true">·</span>
+      <span>Tallas desde la 4 hasta la 16</span>
+      <a href="#mayoristas">¿Compras para tu negocio? Conoce los precios por mayor <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner page-width">
+      <a class="brand" href="#inicio" aria-label="Maciel Llantoy Kids, inicio">
+        <span class="brand-crown" aria-hidden="true">♕</span>
+        <span class="brand-name">Maciel Llantoy <small>Kids</small></span>
+      </a>
+      <button class="mobile-menu-button" id="mobile-menu-button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#mayoristas">Mayoristas</a>
+        <a href="#tienda">Tienda física</a>
+        <a href="#preguntas">Ayuda</a>
+      </nav>
+      <button class="cart-trigger" id="open-cart" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 1.9-1.4L21 8H6M10 20a.8.8 0 1 1-1.6 0 .8.8 0 0 1 1.6 0Zm8 0a.8.8 0 1 1-1.6 0 .8.8 0 0 1 1.6 0Z"/></svg>
+        <span>Mi carrito</span><b id="cart-count" class="cart-count">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero page-width" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><i aria-hidden="true"></i> Colección infantil</span>
+        <h1 id="hero-title">Pequeños looks,<br><em>grandes sonrisas.</em></h1>
+        <p>Prendas llenas de color y detalles especiales para acompañar cada aventura. Encuentra tu modelo favorito y elige la talla y el color.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogo">Explorar catálogo <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#mayoristas">Comprar al por mayor</a>
+        </div>
+        <div class="hero-notes">
+          <span><b aria-hidden="true">♡</b> Tallas 4 a 16</span>
+          <span><b aria-hidden="true">♡</b> Compra por unidad o por mayor</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo-wrap" id="hero-carousel" role="region" aria-roledescription="carrusel" aria-label="Modelos destacados">
+          <img class="hero-photo" id="hero-image" src="assets/hero.jpg" alt="Look infantil de la colección Maciel Llantoy Kids">
+          <div class="hero-carousel-controls" aria-label="Controles del carrusel">
+            <button type="button" id="hero-previous" aria-label="Modelo anterior">‹</button>
+            <div class="hero-dots" id="hero-dots" aria-label="Elegir modelo destacado"></div>
+            <button type="button" id="hero-pause" aria-label="Pausar carrusel" aria-pressed="false">Ⅱ</button>
+            <button type="button" id="hero-next" aria-label="Modelo siguiente">›</button>
+          </div>
+        </div>
+        <div class="hero-sticker"><span class="sticker-heart">♡</span><span><b id="hero-slide-title">Modelo Floral</b><small id="hero-slide-copy">Detalles que enamoran</small></span></div>
+        <div class="hero-petal petal-one" aria-hidden="true">✿</div>
+        <div class="hero-petal petal-two" aria-hidden="true">✧</div>
+      </div>
+    </section>
+
+    <section class="service-ribbon" aria-label="Información de compra">
+      <div class="service-inner page-width">
+        <div class="service-item"><span class="service-icon">♡</span><span><b>Compra a tu ritmo</b><small>Por unidad y al por mayor</small></span></div>
+        <div class="service-item"><span class="service-icon">✦</span><span><b>Atención cercana</b><small>Te ayudamos por WhatsApp</small></span></div>
+        <div class="service-item"><span class="service-icon">⌖</span><span><b>También en tienda</b><small>Visítanos en La Victoria</small></span></div>
+      </div>
+    </section>
+
+    <section class="catalog-section page-width section-space" id="catalogo" aria-labelledby="catalog-title">
+      <div class="section-heading catalog-heading">
+        <div>
+          <span class="eyebrow"><i aria-hidden="true"></i> Encuentra tu favorito</span>
+          <h2 id="catalog-title">Un look para cada ocasión</h2>
+          <p>Explora los modelos, elige tus variantes y agrégalos al carrito.</p>
+        </div>
+        <a class="catalog-pdf-link" href="assets/catalogo-completo.pdf" target="_blank" rel="noopener">Ver catálogo completo <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="catalog-tools">
+        <div class="category-filters" role="group" aria-label="Filtrar por categoría">
+          <button class="filter-chip active" data-category="todos" aria-pressed="true">Todo</button>
+          <button class="filter-chip" data-category="polos" aria-pressed="false">Polos y conjuntos</button>
+          <button class="filter-chip" data-category="faldas" aria-pressed="false">Faldas short</button>
+          <button class="filter-chip" data-category="accesorios" aria-pressed="false">Carteritas</button>
+        </div>
+        <div class="catalog-search">
+          <label class="search-box"><span class="sr-only">Buscar producto</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg><input id="product-search" type="search" placeholder="Buscar un modelo"></label>
+          <label class="size-filter"><span class="sr-only">Filtrar por talla</span><select id="size-filter"><option value="">Todas las tallas</option><option value="4">Talla 4</option><option value="6">Talla 6</option><option value="8">Talla 8</option><option value="10">Talla 10</option><option value="12">Talla 12</option><option value="14">Talla 14</option><option value="16">Talla 16</option></select></label>
+        </div>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">♡</span><p>No encontramos modelos con esos filtros.</p><button class="text-button" id="clear-filters">Ver todo el catálogo</button>
+      </div>
+      <div class="catalog-note"><span aria-hidden="true">✦</span> La disponibilidad de talla y color se confirma al preparar tu pedido.</div>
+    </section>
+
+    <section class="wholesale-section section-space" id="mayoristas" aria-labelledby="wholesale-title">
+      <div class="wholesale-inner page-width">
+        <div class="wholesale-copy">
+          <span class="eyebrow eyebrow-light"><i aria-hidden="true"></i> Para tiendas y emprendedoras</span>
+          <h2 id="wholesale-title">¿Tienes un negocio?<br><em>Crezcamos juntas.</em></h2>
+          <p>El catálogo incluye precios por cantidad en algunos modelos. Cuéntanos qué necesitas y te ayudamos a armar tu pedido mayorista.</p>
+          <a class="button button-white" href="#" data-whatsapp-message="Hola, quisiera información sobre compras al por mayor en Maciel Llantoy Kids.">Consultar por mayor <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="wholesale-card">
+          <div class="wholesale-card-head"><span>Precios por cantidad</span><span class="wholesale-flower" aria-hidden="true">✿</span></div>
+          <div class="wholesale-row"><span><b>3 unidades</b><small>Precio según modelo</small></span><b class="wholesale-price">Desde S/ 39</b></div>
+          <div class="wholesale-row"><span><b>Docena</b><small>Precio por unidad según modelo</small></span><b class="wholesale-price">Desde S/ 12</b></div>
+          <div class="wholesale-row"><span><b>Ciento</b><small>Precio por unidad según modelo</small></span><b class="wholesale-price">Desde S/ 11</b></div>
+          <p>Los montos cambian según el modelo. Te confirmaremos el precio y las combinaciones disponibles antes de cerrar el pedido.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section page-width section-space" aria-labelledby="how-title">
+      <div class="section-heading centered">
+        <span class="eyebrow"><i aria-hidden="true"></i> Comprar es sencillo</span>
+        <h2 id="how-title">Tu pedido, paso a paso</h2>
+        <p>Elige tus prendas y coordinamos contigo los últimos detalles.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><span class="step-icon" aria-hidden="true">♡</span><h3>Elige tus modelos</h3><p>Filtra por categoría, selecciona talla y color, y agrega cada prenda al carrito.</p></article>
+        <article class="step-card"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">✎</span><h3>Envía tu pedido</h3><p>El carrito prepara el detalle para que lo revisemos contigo por WhatsApp.</p></article>
+        <article class="step-card"><span class="step-number">03</span><span class="step-icon" aria-hidden="true">♡</span><h3>Confirma y disfruta</h3><p>Validamos stock, precio y entrega. Luego puedes pagar por Yape y enviar tu constancia.</p></article>
+      </div>
+    </section>
+
+    <section class="store-section" id="tienda" aria-labelledby="store-title">
+      <div class="store-inner page-width">
+        <div class="store-map-card map-link">
+          <div class="map-grid" aria-hidden="true"><span class="map-street street-one"></span><span class="map-street street-two"></span><span class="map-street street-three"></span><span class="map-label map-label-one">Av. Miguel Grau</span><span class="map-label map-label-two">Av. Luna Pizarro</span><span class="map-pin">⌖</span><span class="map-place">Galería<br><b>El Azul</b></span></div>
+          <iframe class="map-preview" title="Mapa de la tienda Maciel Llantoy Kids en La Victoria" src="https://maps.google.com/maps?output=embed&amp;q=-12.062917%2C-77.021173&amp;z=17" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="map-card-caption" href="https://maps.app.goo.gl/EfWAq5ZLLUK4PnS5A" target="_blank" rel="noopener">Abrir ubicación exacta en Maps ↗</a>
+        </div>
+        <div class="store-copy">
+          <span class="eyebrow"><i aria-hidden="true"></i> También nos encuentras aquí</span>
+          <h2 id="store-title">Ven a conocernos</h2>
+          <p>Te esperamos en nuestra tienda física. Escríbenos si quieres confirmar disponibilidad antes de visitarnos.</p>
+          <div class="store-detail"><span class="detail-icon">⌖</span><span><b>Dirección</b><small>Av. Miguel Grau 486, Galería El Azul, puesto 91<br>Referencia: Av. Grau con Av. Luna Pizarro<br>La Victoria 15033, Perú</small></span></div>
+          <div class="store-detail"><span class="detail-icon">◷</span><span><b>Horario de atención</b><small>De lunes a domingo, de 5:30 a. m. a 9:30 a. m.</small></span></div>
+          <div class="store-actions"><a class="button button-primary" href="https://maps.app.goo.gl/EfWAq5ZLLUK4PnS5A" target="_blank" rel="noopener">Cómo llegar <span aria-hidden="true">↗</span></a><a class="store-whatsapp" href="#" data-whatsapp-message="Hola, quiero consultar el horario y la disponibilidad de la tienda física.">Consultar antes de ir</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="payment-section page-width" aria-labelledby="payment-title">
+      <div class="payment-heading"><span class="eyebrow"><i aria-hidden="true"></i> Opciones de pago</span><h2 id="payment-title">Paga como te resulte más cómodo</h2><p>Te compartiremos los datos y confirmaremos tu pago al coordinar el pedido.</p></div>
+      <div class="payment-methods">
+        <article class="payment-method"><img src="assets/logo-yape.svg" alt="Yape"><div><b>Yape</b><p>+51 986 871 807 · Yadira Laime</p><small>Envía la constancia para confirmar tu pedido.</small></div><a href="#" data-whatsapp-message="Hola, quisiera confirmar los datos de pago por Yape para un pedido." aria-label="Consultar pago por Yape">Consultar <span aria-hidden="true">→</span></a></article>
+        <article class="payment-method"><img src="assets/logo-bcp.svg" alt="BCP"><div><b>Transferencia bancaria</b><p>Banco de Crédito del Perú</p><small>Solicita los datos de cuenta por WhatsApp al confirmar tu pedido.</small></div><a href="#" data-whatsapp-message="Hola, quisiera pagar mi pedido mediante transferencia bancaria BCP. ¿Me comparten los datos de cuenta?" aria-label="Consultar transferencia BCP">Consultar <span aria-hidden="true">→</span></a></article>
+      </div>
+    </section>
+
+    <section class="faq-section page-width section-space" id="preguntas" aria-labelledby="faq-title">
+      <div class="section-heading centered"><span class="eyebrow"><i aria-hidden="true"></i> Estamos para ayudarte</span><h2 id="faq-title">Preguntas frecuentes</h2></div>
+      <div class="faq-list">
+        <details><summary>¿Qué tallas puedo encontrar?<span aria-hidden="true">+</span></summary><p>La colección incluye prendas desde la talla 4 hasta la 16. La disponibilidad depende del modelo, color y stock; te la confirmamos antes de cerrar el pedido.</p></details>
+        <details><summary>¿Puedo comprar una sola prenda?<span aria-hidden="true">+</span></summary><p>Sí. Agrega el producto al carrito y envíanos tu pedido. Si el catálogo solo muestra un precio por cantidad, te confirmaremos el precio por unidad antes del pago.</p></details>
+        <details><summary>¿Cómo funcionan los precios mayoristas?<span aria-hidden="true">+</span></summary><p>Algunos modelos tienen precios para 3 unidades, docena o ciento. El precio y la posibilidad de combinar modelos pueden variar; consúltanos para revisar tu pedido.</p></details>
+        <details><summary>¿Qué métodos de pago aceptan?<span aria-hidden="true">+</span></summary><p>Puedes pagar por Yape o mediante transferencia BCP. Te compartiremos los datos necesarios al coordinar el pedido y confirmaremos el pago antes de prepararlo.</p></details>
+      </div>
+    </section>
+
+    <section class="closing-band page-width">
+      <div><span class="closing-heart" aria-hidden="true">♡</span><h2>¿Te ayudamos a elegir?</h2><p>Cuéntanos qué modelo buscas y te orientamos con las tallas disponibles.</p></div>
+      <a class="button button-primary" href="#" data-whatsapp-message="Hola, necesito ayuda para elegir una prenda de Maciel Llantoy Kids.">Hablemos por WhatsApp <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main page-width">
+      <div class="footer-brand-block"><a class="brand brand-footer" href="#inicio"><span class="brand-crown" aria-hidden="true">♕</span><span class="brand-name">Maciel Llantoy <small>Kids</small></span></a><p>Moda infantil con mucho amor, para pequeñas grandes sonrisas.</p></div>
+      <div class="footer-column"><b>Compra</b><a href="#catalogo">Catálogo</a><a href="#mayoristas">Precios mayoristas</a><a href="assets/catalogo-completo.pdf" target="_blank" rel="noopener">Catálogo PDF</a></div>
+      <div class="footer-column"><b>Visítanos</b><a href="#tienda">Tienda física</a><a href="#preguntas">Preguntas frecuentes</a><a href="#" data-whatsapp-message="Hola, tengo una consulta sobre Maciel Llantoy Kids.">WhatsApp</a></div>
+    </div>
+    <div class="footer-bottom page-width"><span>© <span id="current-year"></span> Maciel Llantoy Kids</span><span>La Victoria, Lima · Perú</span></div>
+  </footer>
+
+  <a class="whatsapp-float" href="#" data-whatsapp-message="Hola, quisiera hacer una consulta sobre Maciel Llantoy Kids." aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.7a8.5 8.5 0 1 1 16.2-4Zm-8.5-6a6.2 6.2 0 0 0-5.3 9.4l.2.4-.7 2.3 2.4-.6.4.2a6.2 6.2 0 1 0 3-11.7Zm3.5 8.1c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a5.1 5.1 0 0 1-2.5-2.2c-.2-.3.2-.3.6-1 .1-.1 0-.3 0-.4l-.6-1.4c-.1-.4-.3-.4-.5-.4h-.4c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.8s.8 2 .9 2.1a7.1 7.1 0 0 0 2.8 2.5c1.7.7 2.1.6 2.5.5.4-.1 1.2-.5 1.4-1 .2-.5.2-.9.1-1-.1-.1-.2-.1-.4-.2Z"/></svg></a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="modal product-modal" id="product-dialog" aria-labelledby="product-dialog-title">
+    <button class="modal-close" type="button" data-close-product aria-label="Cerrar">×</button>
+    <div id="product-dialog-content"></div>
+  </dialog>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-panel">
+      <div class="cart-header"><div><span class="eyebrow"><i aria-hidden="true"></i> Tu selección</span><h2 id="cart-title">Mi carrito <span id="cart-title-count"></span></h2></div><button class="modal-close" type="button" data-close-cart aria-label="Cerrar carrito">×</button></div>
+      <div class="cart-content" id="cart-content"></div>
+      <div class="cart-summary" id="cart-summary"></div>
+    </div>
+  </dialog>
+
+  <dialog class="modal checkout-modal" id="checkout-dialog" aria-labelledby="checkout-title">
+    <button class="modal-close" type="button" data-close-checkout aria-label="Cerrar">×</button>
+    <span class="eyebrow"><i aria-hidden="true"></i> Último paso</span>
+    <h2 id="checkout-title">Coordinemos tu pedido</h2>
+    <p>Completa tus datos. El resumen se abrirá en WhatsApp para confirmar stock, precio final y entrega.</p>
+    <form id="checkout-form" class="checkout-form">
+      <label>Tu nombre<input name="name" autocomplete="name" required placeholder="¿Cómo te llamas?"></label>
+      <label>Tu celular<input name="phone" autocomplete="tel" inputmode="tel" required placeholder="Número de contacto"></label>
+      <label>¿Cómo prefieres recibirlo?<select name="delivery" required><option value="">Elige una opción</option><option>Coordinar recojo en tienda</option><option>Coordinar envío</option></select></label>
+      <label class="district-field">Distrito o referencia<input name="district" placeholder="Opcional, para coordinar la entrega"></label>
+      <fieldset class="checkout-payment"><legend>Elige un método de pago</legend>
+        <label><input type="radio" name="payment" value="Yape" checked><img src="assets/logo-yape.svg" alt=""><span>Yape</span></label>
+        <label><input type="radio" name="payment" value="Transferencia BCP"><img src="assets/logo-bcp.svg" alt=""><span>Transferencia BCP</span></label>
+      </fieldset>
+      <p class="payment-confirmation">Te compartiremos los datos de pago al confirmar disponibilidad y entrega.</p>
+      <button class="button button-primary button-wide" type="submit">Enviar pedido por WhatsApp <span aria-hidden="true">→</span></button>
+    </form>
+  </dialog>
+</body>
+</html>

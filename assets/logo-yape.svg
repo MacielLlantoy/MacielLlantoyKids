@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56" role="img" aria-labelledby="title">
+  <title id="title">Yape</title>
+  <rect width="180" height="56" rx="15" fill="#7027A3"/>
+  <path d="M18 15h35a10 10 0 0 1 10 10v9a10 10 0 0 1-10 10H39l-11 7v-7h-1a10 10 0 0 1-10-10v-9a10 10 0 0 1 10-10Z" fill="#00C8B7"/>
+  <text x="35.5" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#fff">S/</text>
+  <text x="77" y="39" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1.4" fill="#fff">yape</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56" role="img" aria-labelledby="title">
+  <title id="title">BCP Banco de Crédito del Perú</title>
+  <rect width="180" height="56" rx="15" fill="#F5F9FD"/>
+  <path d="M17 17h25v8H17zm0 14h25v8H17z" fill="#0873B9"/>
+  <path d="M17 17h8v8h-8z" fill="#E95B49"/><path d="M34 31h8v8h-8z" fill="#F0B544"/>
+  <text x="52" y="35" font-family="Arial,sans-serif" font-size="24" font-weight="800" letter-spacing=".5" fill="#064B87">BCP</text>
+  <text x="53" y="45" font-family="Arial,sans-serif" font-size="6.6" font-weight="700" letter-spacing=".65" fill="#55728B">BANCO DE CRÉDITO DEL PERÚ</text>
+</svg>
